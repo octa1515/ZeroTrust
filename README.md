@@ -8,6 +8,20 @@
 
 Download the latest stable release from the [Releases](https://github.com/octa1515/ZeroTrust/releases) page.
 
+
+## Support the Project
+
+If you find Zero Trust useful and want to support its development, you can make a donation in Monero (XMR).
+
+**Monero (XMR) — Cake Wallet**
+
+Wallet address:
+
+`84NSiWbfQndNer7mM8Ley29LYMpRyUj7AS6YkBzuJpfkgPYGXkwatdqgno65FZvuzCQovdydnNyuvRs4cTKcMwrT8nDLPTS`
+
+Thank you for supporting the project!
+
+
 ## Overview
 
 Zero Trust uses Android's Call Screening Service to filter incoming calls based on the user's contact list.
