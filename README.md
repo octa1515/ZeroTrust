@@ -81,7 +81,7 @@ When call screening is disabled, incoming calls are allowed without contact-base
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/alexey12345qop-dot/ZeroTrust.git
+   git clone https://github.com/octa1515/ZeroTrust.git
    ```
 
 2. Open the project in Android Studio.
