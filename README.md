@@ -2,6 +2,12 @@
 
 **Zero Trust** is an Android application designed to screen incoming phone calls and block calls from numbers that are not saved in the user's contacts.
 
+## Download
+
+**[Download Zero Trust v1.0.0 (APK)](https://github.com/octa1515/ZeroTrust/releases/download/v1.0.0/app-release.apk)**
+
+Download the latest stable release from the [Releases](https://github.com/octa1515/ZeroTrust/releases) page.
+
 ## Overview
 
 Zero Trust uses Android's Call Screening Service to filter incoming calls based on the user's contact list.
