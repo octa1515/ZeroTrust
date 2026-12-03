@@ -31,3 +31,7 @@ key.properties
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Local build outputs
+/app/debug/
+/app/release/
