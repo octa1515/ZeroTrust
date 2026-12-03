@@ -8,6 +8,12 @@
 
 Download the latest stable release from the [Releases](https://github.com/octa1515/ZeroTrust/releases) page.
 
+## F-Droid Repository
+
+Zero Trust is also available through an independent F-Droid-compatible repository. This is a third-party repository and is not part of the official F-Droid repository.
+
+Repository URL: https://octa1515.github.io/ZeroTrust-FDroid-Repo/repo
+
 
 ## Support the Project
 
