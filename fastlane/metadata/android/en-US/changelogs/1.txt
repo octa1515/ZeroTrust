@@ -1,0 +1,1 @@
+Initial release. Screens incoming calls, allows numbers saved in contacts, and rejects numbers not found in contacts when screening is enabled.

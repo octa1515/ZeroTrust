@@ -1,0 +1,26 @@
+Zero Trust screens incoming phone calls and blocks calls from numbers that are not saved in your contacts.
+
+FEATURES
+- Screens incoming calls using Android's Call Screening Service.
+- Allows calls from numbers found in your contacts.
+- Rejects calls from numbers that are not saved in your contacts when screening is enabled.
+- Shows the screening status with an animated spiral.
+- Lets you enable or disable screening by tapping the π symbol.
+- Minimalist dark interface.
+
+HOW IT WORKS
+When call screening is enabled, Zero Trust checks the incoming caller's number against your device contacts. Saved numbers are allowed; numbers not found in contacts are rejected. When screening is disabled, calls are allowed without contact-based filtering.
+
+REQUIREMENTS
+- Android 10 or later.
+- Contacts permission.
+- Zero Trust must be assigned the Android Call Screening role.
+
+SETUP
+1. Install and open Zero Trust.
+2. Grant permission to access contacts.
+3. Assign the Android Call Screening role to Zero Trust.
+4. Tap the π symbol to enable call screening.
+
+SOURCE CODE
+https://github.com/octa1515/ZeroTrust
